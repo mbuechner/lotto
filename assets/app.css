@@ -1,0 +1,36 @@
+body {
+  background: var(--bs-body-bg);
+}
+
+.table td, .table th {
+  vertical-align: middle;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.num-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.1rem;
+  height: 2.1rem;
+  padding: 0 .55rem;
+  border-radius: 999px;
+  border: 1px solid var(--bs-border-color);
+  background: var(--bs-body-bg);
+  font-weight: 600;
+}
+
+.num-pill.text-bg-success {
+  border: 0;
+}
+
+.num-pill + .num-pill {
+  margin-left: .35rem;
+}
+
+.small-muted {
+  color: var(--bs-secondary-color);
+}
